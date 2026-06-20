@@ -1,40 +1,105 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Hospital Dashboard</title>
+<title>Sankalpa Hospital Dashboard</title>
+
 <style>
 
 body{
 font-family:Arial;
 background:#f5f5f5;
+margin:0;
+}
+
+.header{
+background:#d32f2f;
+color:white;
+padding:20px;
+text-align:center;
 }
 
 .card{
 background:white;
-padding:20px;
 margin:20px;
+padding:20px;
 border-radius:10px;
 box-shadow:0px 0px 10px gray;
 }
 
+button{
+padding:10px 20px;
+background:#d32f2f;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.status{
+color:green;
+font-weight:bold;
+font-size:18px;
+}
+
+#patientData{
+display:none;
+}
+
 </style>
+
 </head>
+
 <body>
 
-<h1>Hospital Dashboard</h1>
+<div class="header">
+<h1>Welcome To Sankalpa Hospital</h1>
+</div>
 
 <div class="card">
-<h3>Emergency Alert</h3>
 
-<p>Patient Name : Santhosh</p>
-<p>Phone Number : 9347044680</p>
-<p>Location : Hyderabad</p>
+<h2>Status</h2>
+
+<p class="status">
+🟢 ACTIVE
+</p>
+
+<p>
+Waiting for emergency alerts...
+</p>
+
+<button onclick="showPatient()">
+View Emergency Alerts
+</button>
+
+</div>
+
+<div class="card" id="patientData">
+
+<h2>Emergency Alert</h2>
+
+<p><b>Patient Name:</b> Santhosh</p>
+
+<p><b>Phone Number:</b> 9347044680</p>
+
+<p><b>Blood Group:</b> O+</p>
+
+<p><b>Vehicle Number:</b> AP39AB1234</p>
+
+<p><b>Location:</b> Hyderabad</p>
 
 <button>
 Accept Emergency
 </button>
 
 </div>
+
+<script>
+
+function showPatient(){
+document.getElementById("patientData").style.display="block";
+}
+
+</script>
 
 </body>
 </html>
